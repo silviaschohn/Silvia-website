@@ -3,7 +3,7 @@ title: "Ibiza Skylink"
 order: 1
 blurb: "A transportation concept that reimagines how guests move across Ibiza, transforming transit into an exciting scenic experience while connecting the island's culture, nightlife, and natural landscapes."
 imageFolder: "ibiza-skylink"
-featured: true
+featured: false
 featuredImage: "featured.jpg"
 images:
   - "slide-1.jpg"
